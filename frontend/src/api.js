@@ -1,4 +1,6 @@
-const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_BASE = (
+  import.meta.env.VITE_API_URL || "https://chatgpt-clone-5tkx.onrender.com"
+).replace(/\/$/, "");
 
 export async function apiFetch(path, options = {}) {
   const cleanBase = BASE_URL.replace(/\/$/, "");
